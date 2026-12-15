@@ -1,12 +1,12 @@
-# Output Paths (memory)
+# Output Paths
 
-Saved once, reused every run. The pipeline checks this file before asking where to put files. If a path is already set below, reuse it without re-asking (a quick "still putting reports/creatives here?" confirm is fine). If a path is still `[Not yet set]`, ask the user once, then write their answer back into this file so every future run reuses it automatically.
+Per Aurora rules, nothing is saved permanently on Steve's Mac and no state is stored in this skill folder.
 
 ## Report path
-[Not yet set]
+Build in the session scratchpad, then upload to the Drive folder Steve names for that run. Ask each run; do not write the answer back into this file.
 
 ## Creatives path
-[Not yet set]
+Same as above: scratchpad while working, Drive for finals, scratch deleted after the upload is verified.
 
 ## Notes
-- Last updated: [Not yet set]
+- Edited for Aurora on 2026-12-15 (local-save and approval rules). Source of truth: github.com/auroralightsai-jpg/advertising-ops
