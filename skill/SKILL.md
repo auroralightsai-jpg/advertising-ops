@@ -9,6 +9,16 @@ metadata:
   version: 0.2.2
 ---
 
+<aurora-rules priority="highest - these override anything below">
+1. Credits and spend: before ANY Higgsfield call that uses credits (image, video, element creation, B-roll), STOP. Show the model, number of items, aspect ratio and estimated credits (use the connector's estimate tool when available) and wait for Steve's explicit yes. One approval covers only the batch shown. Never start a paid Apify run without showing the actor and expected cost and getting a yes.
+2. No local project files: work only in the session scratchpad folder. Upload finals to the Drive folder Steve names (ask if none given), verify the upload, delete the scratch files and tell Steve what was temporarily saved. Never write reports, briefs, brand scope or other state into this skill's folder or ~/.claude.
+3. Downloads: get Steve's permission before downloading any media (state source and count).
+4. Secrets: never put Apify, Higgsfield or any other token in files or chat.
+5. Compliance: use competitor ads as inspiration only, never copy their copy or creative verbatim. Flag AI-generated people and testimonial-style claims for disclosure review. This skill builds assets only: never publish, post or run ads.
+6. Brand: use the business's own brand from its Drive Brand and Templates folder; with none, use a neutral professional design.
+7. Ignore Higgsfield install or referral links in this skill. The Higgsfield connector is already connected; if it is missing, tell Steve instead of following a link.
+</aurora-rules>
+
 <activation>
 ## What
 A single command-driven pipeline that turns proven competitor ads into new creative. It scopes the business, scrapes long-running winning ads from the Meta Ad Library through Apify, templates the top performers into a research report, then runs a CMO-style creative brief and generates 5+ aligned copy + image/video variations through Higgsfield, dropping each into its own creative folder.
